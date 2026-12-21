@@ -1,0 +1,29 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Dependencias y compilaciones
+node_modules/
+dist/
+build/
+
+# Entornos y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.temp
+*~
+
+# Carpeta con el proyecto de stitch
+proyecto con ia/

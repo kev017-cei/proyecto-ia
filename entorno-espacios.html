@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entorno y espacios | HIDDEN LANDS</title>
+  <meta name="description" content="Entorno y espacios representativos de HIDDEN LANDS.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido principal</a>
+  <header class="cabecera">
+    <div class="cabecera__contenedor">
+      <a class="cabecera__marca" href="index.html" aria-label="HIDDEN LANDS, inicio">HIDDEN LANDS</a>
+      <button class="navegacion__alternador" type="button" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Abrir menú" title="Abrir menú">
+        <span class="navegacion__alternador-texto">Menú</span>
+        <span class="navegacion__alternador-icono" aria-hidden="true"></span>
+      </button>
+      <nav id="navegacion-principal" class="navegacion" aria-label="Navegación principal">
+        <ul class="navegacion__lista">
+          <li><a class="navegacion__enlace" href="index.html">Inicio</a></li>
+          <li><a class="navegacion__enlace" href="line-up.html">Line-up</a></li>
+          <li><a class="navegacion__enlace" href="llegar-alojamiento.html">Llegar y alojamiento</a></li>
+          <li><a class="navegacion__enlace navegacion__enlace--activo" href="entorno-espacios.html" aria-current="page">Entorno y espacios</a></li>
+          <li><a class="navegacion__enlace" href="aviso-legal.html">Aviso legal</a></li>
+        </ul>
+      </nav>
+      <a class="cabecera__tickets" href="line-up.html">Entradas · Tickets</a>
+    </div>
+  </header>
+
+  <main id="contenido" class="pagina">
+    <section class="entorno-hero" aria-labelledby="titulo-principal">
+      <div><p>6 ENCLAVES · BOSQUE ATLÁNTICO</p><h1 id="titulo-principal">ENTORNO &amp; ESPACIOS</h1></div>
+      <p>Arquitectura efímera e integración respetuosa entre caballerizas y fragas autóctonas de Galicia.</p>
+    </section>
+
+    <section class="entorno-panel" aria-labelledby="espacios">
+      <div class="entorno-toolbar">
+        <h2 id="espacios" class="sr-only">Espacios</h2>
+        <div class="entorno__filtros" aria-label="Filtrar espacios">
+          <button type="button" class="entorno__filtro entorno__filtro--activo" data-entorno-filtro="todos" aria-pressed="true">TODOS 06</button>
+          <button type="button" class="entorno__filtro" data-entorno-filtro="escenarios" aria-pressed="false">ESCENARIOS</button>
+          <button type="button" class="entorno__filtro" data-entorno-filtro="descanso" aria-pressed="false">DESCANSO &amp; GASTRONOMÍA</button>
+          <button type="button" class="entorno__filtro" data-entorno-filtro="paisaje" aria-pressed="false">ARTE &amp; PAISAJE</button>
+        </div>
+        <span class="entorno-coord">GALICIA · 42°52'57"N</span>
+      </div>
+      <div class="entorno__rejilla">
+        <article class="entorno__tarjeta" data-entorno-categoria="escenarios">
+          <button class="entorno__imagen" type="button" data-lightbox-abrir aria-label="Ampliar imagen de A Carballeira">
+            <img src="assets/images/entorno-1.png" alt="Escenario nocturno del bosque" loading="lazy">
+          </button>
+          <div><h3>A CARBALLEIRA</h3><span>ESCENARIO 01</span></div>
+        </article>
+        <article class="entorno__tarjeta" data-entorno-categoria="escenarios">
+          <button class="entorno__imagen" type="button" data-lightbox-abrir aria-label="Ampliar imagen de Domo inmersivo">
+            <img src="assets/images/entorno-2.png" alt="Domo inmersivo iluminado" loading="lazy">
+          </button>
+          <div><h3>DOMO INMERSIVO</h3><span>ESCENARIO 02</span></div>
+        </article>
+        <article class="entorno__tarjeta" data-entorno-categoria="paisaje">
+          <button class="entorno__imagen" type="button" data-lightbox-abrir aria-label="Ampliar imagen de Lámina de agua">
+            <img src="assets/images/entorno-3.png" alt="Lámina de agua al atardecer" loading="lazy">
+          </button>
+          <div><h3>LÁMINA DE AGUA</h3><span>DESCANSO</span></div>
+        </article>
+        <article class="entorno__tarjeta" data-entorno-categoria="descanso">
+          <button class="entorno__imagen" type="button" data-lightbox-abrir aria-label="Ampliar imagen de Claro gastronómico">
+            <img src="assets/images/entorno-4.png" alt="Claro gastronómico con mesas" loading="lazy">
+          </button>
+          <div><h3>CLARO GASTRONÓMICO</h3><span>KM 0 &amp; VEGAN</span></div>
+        </article>
+        <article class="entorno__tarjeta" data-entorno-categoria="paisaje">
+          <button class="entorno__imagen" type="button" data-lightbox-abrir aria-label="Ampliar imagen de Paseo sonoro">
+            <img src="assets/images/entorno-5.png" alt="Instalación de arte sonora" loading="lazy">
+          </button>
+          <div><h3>PASEO SONORO</h3><span>INSTALACIÓN</span></div>
+        </article>
+        <article class="entorno__tarjeta" data-entorno-categoria="paisaje">
+          <button class="entorno__imagen" type="button" data-lightbox-abrir aria-label="Ampliar imagen de Mirador sunset">
+            <img src="assets/images/entorno-6.png" alt="Atardecer sobre el paisaje" loading="lazy">
+          </button>
+          <div><h3>MIRADOR SUNSET</h3><p>PUESTA DE SOL</p></div>
+        </article>
+      </div>
+      <div class="entorno-protocolo"><strong>PROTOCOLO AMBIENTAL</strong><span>100% ENERGÍA SOLAR</span><span>RESIDUO CERO INTEGRAL</span></div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Vista ampliada del espacio">
+    <button class="lightbox__cerrar" type="button" aria-label="Cerrar vista ampliada">Cerrar ×</button>
+    <img class="lightbox__imagen" src="" alt="">
+  </dialog>
+
+  <footer class="pie">
+    <div class="pie__marca">
+      <strong>HIDDEN LANDS · 2025</strong>
+      <p>Encuentro de música electrónica y arte sonoro en los bosques atlánticos y caballerizas de Galicia.</p>
+    </div>
+    <nav class="pie__navegacion" aria-label="Navegación del pie">
+      <strong>RUTA MODULAR</strong>
+      <a class="pie__enlace" href="index.html">01 Inicio</a>
+      <a class="pie__enlace" href="line-up.html">02 Line-up</a>
+      <a class="pie__enlace" href="llegar-alojamiento.html">03 Llegar y alojamiento</a>
+      <a class="pie__enlace" href="entorno-espacios.html">04 Entorno y espacios</a>
+      <a class="pie__enlace" href="aviso-legal.html">05 Aviso legal</a>
+    </nav>
+    <div class="pie__transmision">
+      <strong>TRANSMISIÓN RADIAL</strong>
+      <p>Boletín de frecuencia interna y actualizaciones de set times y pases de acceso.</p>
+      <a class="pie__enlace" href="mailto:terminal@hiddenlands.test">terminal@hiddenlands.test</a>
+    </div>
+    <div class="pie__tecnico">
+      <strong>NODOS &amp; SEÑALES</strong>
+      <span>SYS.STAT · FREQ. 138–145 BPM</span>
+      <span>LOC · GALICIA · BOSQUE ATLÁNTICO</span>
+    </div>
+    <div class="pie__base">
+      <span>© 2025 HIDDEN LANDS · TODOS LOS DERECHOS RESERVADOS</span>
+      <a class="pie__enlace" href="aviso-legal.html">Aviso legal &amp; privacidad</a>
+    </div>
+  </footer>
+</body>
+</html>

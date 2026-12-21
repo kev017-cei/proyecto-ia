@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Line-up | HIDDEN LANDS</title>
+  <meta name="description" content="Line-up representativo de HIDDEN LANDS.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido principal</a>
+  <header class="cabecera">
+    <div class="cabecera__contenedor">
+      <a class="cabecera__marca" href="index.html" aria-label="HIDDEN LANDS, inicio">HIDDEN LANDS</a>
+      <button class="navegacion__alternador" type="button" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Abrir menú" title="Abrir menú">
+        <span class="navegacion__alternador-texto">Menú</span>
+        <span class="navegacion__alternador-icono" aria-hidden="true"></span>
+      </button>
+      <nav id="navegacion-principal" class="navegacion" aria-label="Navegación principal">
+        <ul class="navegacion__lista">
+          <li><a class="navegacion__enlace" href="index.html">Inicio</a></li>
+          <li><a class="navegacion__enlace navegacion__enlace--activo" href="line-up.html" aria-current="page">Line-up</a></li>
+          <li><a class="navegacion__enlace" href="llegar-alojamiento.html">Llegar y alojamiento</a></li>
+          <li><a class="navegacion__enlace" href="entorno-espacios.html">Entorno y espacios</a></li>
+          <li><a class="navegacion__enlace" href="aviso-legal.html">Aviso legal</a></li>
+        </ul>
+      </nav>
+      <a class="cabecera__tickets" href="line-up.html">Entradas · Tickets</a>
+    </div>
+  </header>
+
+  <main id="contenido" class="pagina">
+    <section class="lineup-hero" aria-labelledby="titulo-principal">
+      <div class="lineup-hero__status"><span>TRANSITION SINCRONIZADA · CV RACK 04</span><span>GALICIA · BOSQUE ATLÁNTICO</span></div>
+      <div class="lineup-hero__title">
+        <div><p>ACÚSTICA BIO-MODULAR DE NOCHE</p><h1 id="titulo-principal">PROGRAMACIÓN &amp; LINE-UP 2025</h1></div>
+        <div class="lineup-hero__metric"><strong>118.4</strong><span>PRESIÓN SONORA</span></div>
+      </div>
+    </section>
+
+    <section class="lineup-panel" aria-labelledby="cartel">
+      <div class="lineup-toolbar">
+        <div class="lineup-days"><strong>DÍA:</strong><button class="activo" type="button" data-dia="todos">TODOS (15)</button><button type="button" data-dia="Vie 18">VIE 18</button><button type="button" data-dia="Sáb 19">SÁB 19</button><button type="button" data-dia="Dom 20">DOM 20</button></div>
+        <label class="lineup-search">Buscar artista <input id="buscar-line-up" type="search" placeholder="BUSCAR ARTISTA · FORMATO..."></label>
+      </div>
+      <h2 id="cartel" class="lineup-section-title">01 DIRECTOS DESTACADOS <span>A·V · MODULAR LIVE</span></h2>
+      <p class="lineup-propuesta">Cartel demostrativo: artistas reales incluidos a modo de propuesta, no confirmado como actuación oficial.</p>
+      <div class="lineup-artistas" id="lineup-artistas">
+        <button class="lineup-card" type="button" data-dia="Sáb 19" data-artista="Derrick May" data-origen="Detroit, Estados Unidos" data-estilo="Detroit techno · Electro" data-info="Pionero del Detroit techno y miembro de la célebre Belleville Three. Su trabajo como Rhythim Is Rhythim ayudó a definir el lenguaje melódico y futurista del techno.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>SÁB 19 · 01:30 – 03:30</span></span><span class="lineup-card__formato">DJ SET · DETROIT TECHNO</span><span class="lineup-card__nombre">DERRICK MAY</span><span class="lineup-card__bpm">TEMPO · 128 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Sáb 19" data-artista="Robert Hood" data-origen="Detroit, Estados Unidos" data-estilo="Minimal techno · Detroit techno" data-info="Fundador de Underground Resistance y creador clave del minimal techno con Floorplan y M-Plant. Su propuesta reduce el ritmo y la percusión a formas esenciales.">
+          <span class="lineup-card__meta"><span>02 · DOMO INMERSIVO</span><span>SÁB 19 · 02:00 – 04:30</span></span><span class="lineup-card__formato">LIVE · MINIMAL TECHNO</span><span class="lineup-card__nombre">ROBERT HOOD</span><span class="lineup-card__bpm">TEMPO · 132 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Dom 20" data-artista="Jeff Mills" data-origen="Detroit, Estados Unidos" data-estilo="Techno · Electro · Live" data-info="Pionero de la escena techno de Detroit y antiguo miembro de Underground Resistance. Sus actuaciones destacan por el uso preciso de máquinas y visuales conceptuales.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>DOM 20 · 00:00 – 02:00</span></span><span class="lineup-card__formato">LIVE · TECHNO FUTURISTA</span><span class="lineup-card__nombre">JEFF MILLS</span><span class="lineup-card__bpm">TEMPO · 140 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Dom 20" data-artista="Gary Beck" data-origen="Glasgow, Reino Unido" data-estilo="Techno · Electro · Groove" data-info="DJ y productor escocés asociado a un techno directo y potente, con presencia en sellos como Soma y grandes salas internacionales.">
+          <span class="lineup-card__meta"><span>03 · DOMO INMERSIVO</span><span>DOM 20 · 18:30 – 20:30</span></span><span class="lineup-card__formato">DJ SET · TECHNO</span><span class="lineup-card__nombre">GARY BECK</span><span class="lineup-card__bpm">TEMPO · 138 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Sáb 19" data-artista="Richie Hawtin" data-origen="Banbury, Reino Unido; Canadá" data-estilo="Minimal techno · Electro" data-info="Productor y DJ conocido por su proyecto Plastikman y por impulsar la tecnología digital en directo. Referente del techno minimal internacional.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>SÁB 19 · 03:30 – 05:00</span></span><span class="lineup-card__formato">LIVE · PLASTIKMAN</span><span class="lineup-card__nombre">RICHIE HAWTIN</span><span class="lineup-card__bpm">TEMPO · 132 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Vie 18" data-artista="Surgeon" data-origen="Birmingham, Reino Unido" data-estilo="Techno · Industrial · Experimental" data-info="DJ y productor británico vinculado al techno industrial de Birmingham. Es conocido por sus directos físicos y su experimentación con hardware.">
+          <span class="lineup-card__meta"><span>02 · DOMO INMERSIVO</span><span>VIE 18 · 23:00 – 01:30</span></span><span class="lineup-card__formato">LIVE · TECHNO INDUSTRIAL</span><span class="lineup-card__nombre">SURGEON</span><span class="lineup-card__bpm">TEMPO · 136 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Vie 18" data-artista="Juan Atkins" data-origen="Detroit, Estados Unidos" data-estilo="Detroit techno · Electro" data-info="Fundador de Cybotron y pionero del techno de Detroit, reconocido por acuñar y desarrollar conceptos que relacionan máquinas, futurismo y baile.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>VIE 18 · 22:00 – 23:30</span></span><span class="lineup-card__formato">LIVE · MODEL 500</span><span class="lineup-card__nombre">JUAN ATKINS</span><span class="lineup-card__bpm">TEMPO · 128 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Vie 18" data-artista="Paula Temple" data-origen="Leeds, Reino Unido" data-estilo="Industrial techno · Experimental" data-info="Productora y DJ británica conocida por un techno industrial preciso, texturas abrasivas y actuaciones enfocadas en hardware.">
+          <span class="lineup-card__meta"><span>02 · DOMO INMERSIVO</span><span>VIE 18 · 20:30 – 22:00</span></span><span class="lineup-card__formato">LIVE · INDUSTRIAL TECHNO</span><span class="lineup-card__nombre">PAULA TEMPLE</span><span class="lineup-card__bpm">TEMPO · 140 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Vie 18" data-artista="Blawan" data-origen="Barnsley, Reino Unido" data-estilo="Techno · UK bass · Industrial" data-info="Productor y DJ británico con un lenguaje rítmico duro y físico que mezcla techno, UK bass y percusión experimental.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>VIE 18 · 00:00 – 01:30</span></span><span class="lineup-card__formato">DJ SET · TECHNO</span><span class="lineup-card__nombre">BLAWAN</span><span class="lineup-card__bpm">TEMPO · 140 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Sáb 19" data-artista="DVS1" data-origen="Mineápolis, Estados Unidos" data-estilo="Techno · Hypnotic · Underground" data-info="DJ estadounidense conocido por sets sin pantalla, mezclas cuidadas y una programación centrada en techno underground.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>SÁB 19 · 23:30 – 01:30</span></span><span class="lineup-card__formato">DJ SET · UNDERGROUND TECHNO</span><span class="lineup-card__nombre">DVS1</span><span class="lineup-card__bpm">TEMPO · 136 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Sáb 19" data-artista="Ben Klock" data-origen="Berlín, Alemania" data-estilo="Techno · Deep techno" data-info="DJ y productor alemán vinculado a la escena berlinense y al sello Klockworks. Famoso por sets profundos, largos y estructurados.">
+          <span class="lineup-card__meta"><span>02 · DOMO INMERSIVO</span><span>SÁB 19 · 23:00 – 01:00</span></span><span class="lineup-card__formato">DJ SET · BERLIN TECHNO</span><span class="lineup-card__nombre">BEN KLOCK</span><span class="lineup-card__bpm">TEMPO · 135 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Sáb 19" data-artista="Marcel Dettmann" data-origen="Berlín, Alemania" data-estilo="Techno · Industrial · Dub" data-info="DJ y productor berlinés asociado a Berghain y al sello Ostgut Ton. Su propuesta combina techno crudo, dub y patrones industriales.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>SÁB 19 · 21:30 – 23:30</span></span><span class="lineup-card__formato">DJ SET · INDUSTRIAL TECHNO</span><span class="lineup-card__nombre">MARCEL DETTMANN</span><span class="lineup-card__bpm">TEMPO · 134 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Dom 20" data-artista="Monolake" data-origen="Berlín, Alemania" data-estilo="Dub techno · Experimental" data-info="Proyecto liderado por Robert Henke centrado en el dub techno, el procesamiento digital y la exploración sonora de espacios artificiales.">
+          <span class="lineup-card__meta"><span>03 · DOMO INMERSIVO</span><span>DOM 20 · 16:30 – 18:30</span></span><span class="lineup-card__formato">LIVE · DUB TECHNO</span><span class="lineup-card__nombre">MONOLAKE</span><span class="lineup-card__bpm">TEMPO · 120 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Dom 20" data-artista="Ø[Phase]" data-origen="Moscú, Rusia" data-estilo="Techno · Hypnotic" data-info="Productor de techno hipnótico conocido por secuencias precisas, percusión minimalista y atmósferas profundas.">
+          <span class="lineup-card__meta"><span>01 · PINAR CENTRAL</span><span>DOM 20 · 18:30 – 20:30</span></span><span class="lineup-card__formato">LIVE · HYPNOTIC TECHNO</span><span class="lineup-card__nombre">Ø[PHASE]</span><span class="lineup-card__bpm">TEMPO · 130 BPM</span>
+        </button>
+        <button class="lineup-card" type="button" data-dia="Dom 20" data-artista="Terence Fixmer" data-origen="Francia" data-estilo="EBM · Techno · Electro" data-info="Músico francés que combina techno, EBM y electro industrial en producciones y actuaciones de gran intensidad.">
+          <span class="lineup-card__meta"><span>02 · DOMO INMERSIVO</span><span>DOM 20 · 20:30 – 22:30</span></span><span class="lineup-card__formato">LIVE · EBM TECHNO</span><span class="lineup-card__nombre">TERENCE FIXMER</span><span class="lineup-card__bpm">TEMPO · 135 BPM</span>
+        </button>
+      </div>
+      <h2 class="lineup-section-title lineup-section-title--schedule">MATRIZ TEMPORAL · TIMETABLE RACK</h2>
+      <div class="lineup-schedule">
+        <div><h3>01 · PINAR CENTRAL</h3><p>Surgeon <small>LIVE · TECHNO INDUSTRIAL</small><strong>23:30 – 00:30</strong></p><p>Jeff Mills <small>LIVE · TECHNO FUTURISTA</small><strong>00:30 – 02:00</strong></p><p>Derrick May <small>DJ SET · DETROIT TECHNO</small><strong>02:00 – 04:00</strong></p></div>
+        <div><h3>02 · DOMO INMERSIVO</h3><p>Robert Hood <small>LIVE · MINIMAL TECHNO</small><strong>21:00 – 23:00</strong></p><p>Gary Beck <small>DJ SET · TECHNO</small><strong>23:00 – 01:00</strong></p><p>Richie Hawtin <small>LIVE · PLASTIKMAN</small><strong>01:00 – 03:30</strong></p></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="artista-ficha" aria-labelledby="artista-ficha-nombre">
+    <button class="artista-ficha__cerrar" type="button" aria-label="Cerrar ficha">Cerrar ×</button>
+    <p class="artista-ficha__etiqueta">ARTISTA · TECHNICAL PROFILE</p>
+    <h2 id="artista-ficha-nombre"></h2>
+    <dl>
+      <dt>Origen</dt><dd id="artista-ficha-origen"></dd>
+      <dt>Estilo</dt><dd id="artista-ficha-estilo"></dd>
+    </dl>
+    <p id="artista-ficha-info"></p>
+  </dialog>
+
+  <footer class="pie">
+    <div class="pie__marca">
+      <strong>HIDDEN LANDS · 2025</strong>
+      <p>Encuentro de música electrónica y arte sonoro en los bosques atlánticos y caballerizas de Galicia.</p>
+    </div>
+    <nav class="pie__navegacion" aria-label="Navegación del pie">
+      <strong>RUTA MODULAR</strong>
+      <a class="pie__enlace" href="index.html">01 Inicio</a>
+      <a class="pie__enlace" href="line-up.html">02 Line-up</a>
+      <a class="pie__enlace" href="llegar-alojamiento.html">03 Llegar y alojamiento</a>
+      <a class="pie__enlace" href="entorno-espacios.html">04 Entorno y espacios</a>
+      <a class="pie__enlace" href="aviso-legal.html">05 Aviso legal</a>
+    </nav>
+    <div class="pie__transmision">
+      <strong>TRANSMISIÓN RADIAL</strong>
+      <p>Boletín de frecuencia interna y actualizaciones de set times y pases de acceso.</p>
+      <a class="pie__enlace" href="mailto:terminal@hiddenlands.test">terminal@hiddenlands.test</a>
+    </div>
+    <div class="pie__tecnico">
+      <strong>NODOS &amp; SEÑALES</strong>
+      <span>SYS.STAT · FREQ. 138–145 BPM</span>
+      <span>LOC · GALICIA · BOSQUE ATLÁNTICO</span>
+    </div>
+    <div class="pie__base">
+      <span>© 2025 HIDDEN LANDS · TODOS LOS DERECHOS RESERVADOS</span>
+      <a class="pie__enlace" href="aviso-legal.html">Aviso legal &amp; privacidad</a>
+    </div>
+  </footer>
+</body>
+</html>
